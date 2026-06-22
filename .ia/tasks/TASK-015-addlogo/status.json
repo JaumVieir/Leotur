@@ -1,0 +1,13 @@
+{
+  "task": "TASK-015-addlogo",
+  "etapa_atual": "audit",
+  "etapas": {
+    "discovery": "concluido",
+    "story": "concluido",
+    "spec": "concluido",
+    "backend": "n/a",
+    "frontend": "concluido",
+    "acceptance": "concluido",
+    "audit": "concluido"
+  }
+}

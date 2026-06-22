@@ -1,0 +1,13 @@
+{
+  "task": "TASK-002-banco",
+  "etapa_atual": "concluido",
+  "etapas": {
+    "discovery": "concluido",
+    "story": "aprovado",
+    "spec": "aprovado",
+    "backend": "concluido",
+    "frontend": "nao_aplicavel",
+    "acceptance": "concluido",
+    "audit": "concluido"
+  }
+}

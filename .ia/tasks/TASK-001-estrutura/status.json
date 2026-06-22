@@ -1,0 +1,13 @@
+{
+  "task": "TASK-001-estrutura",
+  "etapa_atual": "aguardando_aprovacao_entrega",
+  "etapas": {
+    "discovery": "concluido",
+    "story": "aprovado",
+    "spec": "aprovado",
+    "backend": "concluido",
+    "frontend": "concluido",
+    "acceptance": "concluido",
+    "audit": "concluido"
+  }
+}

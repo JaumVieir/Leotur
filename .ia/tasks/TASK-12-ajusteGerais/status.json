@@ -1,0 +1,13 @@
+{
+  "task": "TASK-012-ajusteGerais",
+  "etapa_atual": "acceptance",
+  "etapas": {
+    "discovery": "concluido",
+    "story": "concluido",
+    "spec": "concluido",
+    "backend": "concluido",
+    "frontend": "concluido",
+    "acceptance": "pendente",
+    "audit": "pendente"
+  }
+}

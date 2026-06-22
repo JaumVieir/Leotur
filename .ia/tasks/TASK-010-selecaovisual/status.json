@@ -1,0 +1,13 @@
+{
+  "task": "TASK-010-selecaovisual",
+  "etapa_atual": "acceptance",
+  "etapas": {
+    "discovery": "nao_aplicavel",
+    "story": "aprovado",
+    "spec": "aprovado",
+    "backend": "nao_aplicavel",
+    "frontend": "concluido",
+    "acceptance": "concluido",
+    "audit": "concluido"
+  }
+}
