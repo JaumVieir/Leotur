@@ -216,7 +216,7 @@ export default function ViagensForm() {
               />
               {(imagemPreview || imagemAtual) && (
                 <img
-                  src={imagemPreview || `http://localhost:3001/uploads/${imagemAtual}`}
+                  src={imagemPreview || `https://backend-production-a5f4.up.railway.app/uploads/${imagemAtual}`}
                   alt="Pré-visualização"
                   style={{ marginTop: '0.75rem', maxHeight: '180px', borderRadius: '8px', objectFit: 'cover' }}
                 />

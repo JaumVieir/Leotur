@@ -157,7 +157,7 @@ export default function DetalhesViagem() {
             ) : (
               <img
                 src={viagem.imagem
-                  ? `http://localhost:3001/uploads/${viagem.imagem}`
+                  ? `https://backend-production-a5f4.up.railway.app/uploads/${viagem.imagem}`
                   : `https://picsum.photos/seed/${encodeURIComponent(viagem.destino)}/600/400`}
                 alt={viagem.destino}
                 className="detalhe-foto"

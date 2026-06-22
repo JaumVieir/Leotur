@@ -1,4 +1,4 @@
-const API_URL = 'http://localhost:3001'
+const API_URL = 'https://backend-production-a5f4.up.railway.app'
 
 export async function buscarViagem(id) {
   const res = await fetch(`${API_URL}/publico/viagens/${id}`)

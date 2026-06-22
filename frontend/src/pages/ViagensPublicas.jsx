@@ -3,7 +3,7 @@ import { Link, useNavigate } from 'react-router-dom'
 import { listarViagensPublicas, buscarSugestoes } from '../services/publicoService'
 import logoLeotur from '../assets/images/Login.png'
 
-const API_URL = 'http://localhost:3001'
+const API_URL = 'https://backend-production-a5f4.up.railway.app'
 
 const TIPO_LABELS = {
   CONVENCIONAL: 'Convencional',
