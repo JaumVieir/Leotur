@@ -1331,3 +1331,58 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
+/* Admin + Painel — mobile responsivo */
+
+@media (max-width: 767px) {
+  .admin-page {
+    padding: 1.25rem 1rem 2rem;
+  }
+
+  .admin-header {
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .admin-header h1 {
+    font-size: 1.25rem;
+  }
+
+  .admin-form-card {
+    max-width: 100%;
+    padding: 1.25rem;
+  }
+
+  .admin-form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .admin-form-actions .btn {
+    width: 100%;
+  }
+
+  .painel-page {
+    padding: 2rem 1rem;
+  }
+
+  .painel-saudacao {
+    font-size: 1.4rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav-brand-text {
+    display: none;
+  }
+
+  .nav-admin-badge {
+    display: none;
+  }
+
+  .viagens-nav-btn,
+  .viagens-nav-btn-outline {
+    padding: 0.35rem 0.7rem;
+    font-size: 0.8rem;
+  }
+}
