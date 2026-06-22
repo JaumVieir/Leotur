@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { useNavigate, Link } from 'react-router-dom'
 import toast from 'react-hot-toast'
+import { ShieldCheck } from 'lucide-react'
 import { login } from '../services/auth'
 import logoLeotur from '../assets/images/Login.png'
 
@@ -30,9 +31,9 @@ export default function Login() {
       <div className="auth-panel-brand">
         <img src={logoLeotur} alt="LeoTur" className="auth-logo" />
         <p>Sua próxima viagem começa aqui</p>
-        <div className="auth-brand-deco">
-          <span /><span /><span /><span /><span />
-        </div>
+        <ul className="auth-brand-features">
+          <li><ShieldCheck size={16} strokeWidth={2} />Viagens confortáveis e seguras</li>
+        </ul>
       </div>
 
       <div className="auth-panel-form">
