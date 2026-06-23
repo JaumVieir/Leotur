@@ -103,18 +103,18 @@ export default function OnibusLista() {
               ) : (
                 onibus.map(o => (
                   <tr key={o.id}>
-                    <td>{o.identificador}</td>
-                    <td>{o.placa}</td>
-                    <td>{o.marca}</td>
-                    <td>{o.modelo}</td>
-                    <td>{TIPO_LABELS[o.tipo] || o.tipo}</td>
-                    <td>{o.total_assentos}</td>
-                    <td>
+                    <td data-label="ID">{o.identificador}</td>
+                    <td data-label="Placa">{o.placa}</td>
+                    <td data-label="Marca">{o.marca}</td>
+                    <td data-label="Modelo">{o.modelo}</td>
+                    <td data-label="Tipo">{TIPO_LABELS[o.tipo] || o.tipo}</td>
+                    <td data-label="Assentos">{o.total_assentos}</td>
+                    <td data-label="Status">
                       <span className={`admin-badge ${o.ativo ? 'badge-ativo' : 'badge-inativo'}`}>
                         {o.ativo ? 'Ativo' : 'Inativo'}
                       </span>
                     </td>
-                    <td>
+                    <td data-label="">
                       <div className="admin-actions">
                         <Link
                           to={`/admin/onibus/${o.id}/editar`}

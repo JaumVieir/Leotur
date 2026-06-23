@@ -30,6 +30,16 @@
 ✓ Sem alterações de backend
 ✓ Sem novos endpoints ou schema
 
+## Responsividade
+
+✓ Nav em telas ≤ 480 px: `.nav-brand-text` e `.nav-admin-badge` ocultos — apenas logo + botões de ação visíveis, sem overflow
+✓ `.admin-page` em ≤ 767 px: padding reduzido para 1.25rem 1rem 2rem
+✓ `.admin-header` em ≤ 767 px: flex-wrap aplicado — botão "Nova Viagem" quebra linha em vez de sobrepor o título
+✓ `.admin-form-card` em ≤ 767 px: max-width 100%, botões de ação em coluna (largura total)
+✓ `.painel-page` e `.painel-saudacao` com tamanhos reduzidos em ≤ 767 px
+✓ Tabelas (ViagensLista, OnibusLista) em ≤ 640 px: card-view — `<thead>` oculto, cada `<tr>` vira cartão com labels via `data-label`; verificado em viewport 375 × 812 px
+✓ Desktop (1280 px): tabelas mantêm layout original com todas as colunas — sem regressão
+
 ## Resultado
 
-APROVADO — todos os critérios de aceitação atendidos.
+APROVADO — todos os critérios de aceitação atendidos, incluindo responsividade mobile.

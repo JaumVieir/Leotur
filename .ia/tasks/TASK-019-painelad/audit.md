@@ -25,6 +25,12 @@
 ✓ Nav público diferencia perfil corretamente sem criar componente compartilhado
 ✓ Badge "Admin" no nav identifica visualmente o perfil administrativo
 
+## Responsividade
+
+✓ Nenhuma lógica de negócio ou guard alterado — apenas regras CSS adicionadas
+✓ `display: none` no nav em mobile não expõe nem oculta rotas protegidas
+✓ Sem novos componentes ou dependências introduzidos
+
 ## Resultado
 
-APROVADO — sem falhas de segurança, escopo ou contrato.
+APROVADO — sem falhas de segurança, escopo ou contrato. Responsividade adicionada sem regressões.

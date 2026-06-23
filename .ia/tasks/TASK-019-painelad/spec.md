@@ -235,7 +235,57 @@ Adicionar estilo para o badge de admin no nav:
 
 ---
 
-## 5. Arquivos Alterados
+## 5. Responsividade — `frontend/src/index.css`
+
+### 5.0 `@media (max-width: 640px)` — tabelas como cartões
+
+As tabelas `ViagensLista` e `OnibusLista` possuem 8 colunas — ilegíveis num viewport de 375px mesmo com scroll horizontal.
+Solução: transformar cada `<tr>` num cartão e cada `<td>` numa linha label + valor via `::before { content: attr(data-label) }`.
+
+**Alterações no JSX (ViagensLista.jsx e OnibusLista.jsx):**
+- Cada `<td>` recebe `data-label="NomeDaColuna"` (última `<td>` de ações recebe `data-label=""`)
+
+**CSS adicionado:**
+```css
+.admin-table thead    → display: none
+.admin-table,tbody,tr,td → display: block; width: 100%
+.admin-table          → background/shadow/border-radius removidos
+.admin-table tbody tr → card branco com border, border-radius: 12px, shadow
+.admin-table tbody td → flex row; justify-content: space-between; ::before = data-label
+.admin-table tbody td[data-label=""] → justify-content: flex-end; ::before oculto
+.table-responsive     → overflow-x: visible (scroll removido — desnecessário no card view)
+```
+
+Resultado em 375px: cada viagem/ônibus é um cartão com labels cinza + valores à direita.
+
+---
+
+### 5.1 `@media (max-width: 767px)` — admin pages
+
+```css
+.admin-page       → padding reduzido: 1.25rem 1rem 2rem
+.admin-header     → flex-wrap: wrap; gap: 0.75rem (evita overflow do botão Nova Viagem)
+.admin-header h1  → font-size: 1.25rem
+.admin-form-card  → max-width: 100%; padding: 1.25rem
+.admin-form-actions → flex-direction: column-reverse; botões com width: 100%
+.painel-page      → padding: 2rem 1rem
+.painel-saudacao  → font-size: 1.4rem
+```
+
+### 5.2 `@media (max-width: 480px)` — nav compacto
+
+```css
+.nav-brand-text   → display: none  (oculta texto "LEOTUR" — logo permanece)
+.nav-admin-badge  → display: none  (oculta badge "Admin")
+.viagens-nav-btn,
+.viagens-nav-btn-outline → padding e font-size reduzidos
+```
+
+Resultado: em telas ≤ 480 px o nav exibe apenas logo + botões de ação, sem overflow.
+
+---
+
+## 6. Arquivos Alterados
 
 | Arquivo | Ação |
 |---|---|
@@ -250,4 +300,6 @@ Adicionar estilo para o badge de admin no nav:
 | `frontend/src/pages/admin/OnibusLista.jsx` | Alterar (adicionar nav) |
 | `frontend/src/pages/admin/ViagensForm.jsx` | Alterar (adicionar nav) |
 | `frontend/src/pages/admin/OnibusForm.jsx` | Alterar (adicionar nav) |
-| `frontend/src/index.css` | Alterar (.nav-admin-badge) |
+| `frontend/src/pages/admin/ViagensLista.jsx` | Alterar (data-label nos `<td>`) |
+| `frontend/src/pages/admin/OnibusLista.jsx` | Alterar (data-label nos `<td>`) |
+| `frontend/src/index.css` | Alterar (.nav-admin-badge + card-view tabelas + media queries responsivas) |

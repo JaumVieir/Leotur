@@ -107,13 +107,13 @@ export default function ViagensLista() {
               ) : (
                 viagens.map(v => (
                   <tr key={v.id}>
-                    <td>{v.origem}</td>
-                    <td>{v.destino}</td>
-                    <td>{formatarData(v.data)}</td>
-                    <td>{v.horario.slice(0, 5)}</td>
-                    <td>{formatarPreco(v.preco)}</td>
-                    <td>{v.onibus_identificador}</td>
-                    <td>
+                    <td data-label="Origem">{v.origem}</td>
+                    <td data-label="Destino">{v.destino}</td>
+                    <td data-label="Data">{formatarData(v.data)}</td>
+                    <td data-label="Horário">{v.horario.slice(0, 5)}</td>
+                    <td data-label="Preço">{formatarPreco(v.preco)}</td>
+                    <td data-label="Ônibus">{v.onibus_identificador}</td>
+                    <td data-label="Status">
                       <select
                         className={`form-select form-select-sm viagem-status-select status-${v.status.toLowerCase()}`}
                         value={v.status}
@@ -124,7 +124,7 @@ export default function ViagensLista() {
                         ))}
                       </select>
                     </td>
-                    <td>
+                    <td data-label="">
                       <Link
                         to={`/admin/viagens/${v.id}/editar`}
                         className="btn btn-sm admin-btn-secondary"
